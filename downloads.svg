@@ -612,7 +612,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="mda1f5d6579" d="M 43.92465 -39.812178 
+     <path id="m733590a9c5" d="M 43.92465 -39.812178 
 L 43.92465 -40.907747 
 L 56.570795 -140.056727 
 L 69.21694 -40.907747 
@@ -636,7 +636,7 @@ L 334.785981 -125.266548
 L 360.078271 -114.858644 
 L 372.724416 -119.788704 
 L 398.016705 -81.991579 
-L 410.66285 -40.359963 
+L 410.66285 -125.266548 
 L 410.66285 -39.812178 
 L 410.66285 -39.812178 
 L 398.016705 -39.812178 
@@ -666,7 +666,7 @@ z
 " style="stroke: #08f7fe; stroke-opacity: 0.1"/>
     </defs>
     <g clip-path="url(#pa9be4295ba)">
-     <use xlink:href="#mda1f5d6579" x="0" y="288" style="fill: #08f7fe; fill-opacity: 0.1; stroke: #08f7fe; stroke-opacity: 0.1"/>
+     <use xlink:href="#m733590a9c5" x="0" y="288" style="fill: #08f7fe; fill-opacity: 0.1; stroke: #08f7fe; stroke-opacity: 0.1"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_2">
@@ -789,7 +789,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_4">
     <defs>
-     <path id="md7818e67f1" d="M 43.92465 -39.812178 
+     <path id="m63046974e9" d="M 43.92465 -39.812178 
 L 43.92465 -39.812178 
 L 56.570795 -46.385591 
 L 69.21694 -40.907747 
@@ -813,7 +813,7 @@ L 334.785981 -49.124514
 L 360.078271 -49.124514 
 L 372.724416 -51.315651 
 L 398.016705 -45.837807 
-L 410.66285 -39.812178 
+L 410.66285 -48.576729 
 L 410.66285 -39.812178 
 L 410.66285 -39.812178 
 L 398.016705 -39.812178 
@@ -843,7 +843,7 @@ z
 " style="stroke: #00ff41; stroke-opacity: 0.1"/>
     </defs>
     <g clip-path="url(#pa9be4295ba)">
-     <use xlink:href="#md7818e67f1" x="0" y="288" style="fill: #00ff41; fill-opacity: 0.1; stroke: #00ff41; stroke-opacity: 0.1"/>
+     <use xlink:href="#m63046974e9" x="0" y="288" style="fill: #00ff41; fill-opacity: 0.1; stroke: #00ff41; stroke-opacity: 0.1"/>
     </g>
    </g>
    <g id="line2d_35">
@@ -870,7 +870,7 @@ L 334.785981 162.733452
 L 360.078271 173.141356 
 L 372.724416 168.211296 
 L 398.016705 206.008421 
-L 410.66285 247.640037 
+L 410.66285 162.733452 
 " clip-path="url(#pa9be4295ba)" style="fill: none; stroke: #08f7fe; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="line2d_36">
@@ -951,7 +951,7 @@ L 334.785981 238.875486
 L 360.078271 238.875486 
 L 372.724416 236.684349 
 L 398.016705 242.162193 
-L 410.66285 248.187822 
+L 410.66285 239.423271 
 " clip-path="url(#pa9be4295ba)" style="fill: none; stroke: #00ff41; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="patch_3">
