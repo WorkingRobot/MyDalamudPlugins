@@ -47,7 +47,7 @@
         "Author": "Asriel",
         "Name": "Waitingway",
         "InternalName": "Waitingway.Dalamud",
-        "AssemblyVersion": "2.4.2.0",
+        "AssemblyVersion": "2.5.0.0",
         "Description": "Contributes and utilizes crowdsourced login, duty, and roulette queue information for the benefit of everyone.\n\nCurrent features include queue time estimates and notifications via Discord, so you can know when you make it into the game, as well as anonymously collecting and reporting statistics about your queue times to crowdsource information about FFXIV server load and activity. Join our Discord for more information!\n\nDiscord URL: https://waiting.camora.dev/discord",
         "ApplicableVersion": "any",
         "RepoUrl": "https://waiting.camora.dev",
@@ -80,11 +80,11 @@
         "AcceptsFeedback": true,
         "IsHide": false,
         "IsTestingExclusive": false,
-        "LastUpdate": 1777852470,
+        "LastUpdate": 1798912912,
         "DownloadCount": 71631,
-        "DownloadLinkInstall": "https://github.com/WorkingRobot/Waitingway/releases/download/2.4.2/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/WorkingRobot/Waitingway/releases/download/2.4.2/latest.zip",
-        "DownloadLinkTesting": "https://github.com/WorkingRobot/Waitingway/releases/download/2.4.2/latest.zip"
+        "DownloadLinkInstall": "https://github.com/WorkingRobot/Waitingway/releases/download/2.5.0/latest.zip",
+        "DownloadLinkUpdate": "https://github.com/WorkingRobot/Waitingway/releases/download/2.5.0/latest.zip",
+        "DownloadLinkTesting": "https://github.com/WorkingRobot/Waitingway/releases/download/2.5.0/latest.zip"
     },
     {
         "Author": "Asriel",
